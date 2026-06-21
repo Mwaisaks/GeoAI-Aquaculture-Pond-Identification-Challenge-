@@ -1,0 +1,28 @@
+# Raw data (do not commit)
+data/
+
+# Generated outputs
+*.png
+X_train.csv
+X_test.csv
+submission*.csv
+feature_shift_report.csv
+class_conditional_stats.csv
+data_dictionary.csv
+best_params.json
+
+# Model artifacts
+*.pkl
+*.joblib
+*.model
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
